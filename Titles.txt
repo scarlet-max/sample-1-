@@ -1,0 +1,69 @@
+1.) Noise-to-Energy: Harnessing Urban Sound for Sustainable Power
+Overview:
+Convert urban noise into energy to power small devices.
+
+Objectives:
+
+-Design sound energy converters.
+-Test different conversion methods.
+-Implement a prototype in urban areas.
+
+Target Market: High noise-pollution urban areas.
+
+Value Proposition: Sustainable energy from noise, reducing reliance on traditional energy sources.
+
+System Type: IoT
+Sensors capture noise, convert to energy, and monitor via IoT.
+
+2.) SleepSync: Wearable Technology for Personalized Sleep Management
+Overview:
+Track sleep patterns with a wearable device and improve sleep quality.
+
+Objectives:
+-Create a wearable to monitor sleep.
+-Use data to offer personalized sleep improvement tips.
+
+Target Market: People with sleep problems and health-conscious individuals.
+
+Value Proposition: Personalized sleep tips to improve overall health.
+
+System Type: IoT & Application
+Wearable device tracks sleep, app provides insights and suggestions
+
+3.) MedMap: Find the Right Healthcare Near You
+Overview:
+A platform to help users find nearby healthcare providers based on their needs, location, and ratings.
+
+Objectives:
+-Develop an app that allows users to search for healthcare providers.
+-Filter results by specialty, distance, and reviews.
+-Provide real-time availability and appointment scheduling.
+
+Target Market: People seeking healthcare services, especially in unfamiliar areas.
+
+Value Proposition: Helps users easily find and connect with healthcare providers, improving access to quality care.
+
+System Type: Application
+A mobile app that helps users search, filter, and book healthcare services.
+
+4.) CropMate: Your Personalized Weather-Driven Planting Guide
+Overview:
+An app that gives personalized planting recommendations based on local weather patterns and plant preferences.
+
+Objectives:
+
+Develop an app that tracks weather and gives planting advice.
+Provide a personalized planting calendar based on user location and plant needs.
+Offer tips on optimal planting times for different crops.
+Target Market and Value Proposition:
+
+Target Market: Gardeners, farmers, and hobbyists interested in weather-based planting.
+Value Proposition: Helps users optimize planting decisions, boosting plant health and yield.
+System Type: Application
+
+A mobile app that combines weather data with planting guidance to assist users in gardening or farming.
+
+
+
+
+
